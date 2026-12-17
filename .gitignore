@@ -1,0 +1,36 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Frontend build & deps
+web/node_modules/
+web/dist/
+node_modules/
+
+# Secrets and local-only state
+.env
+.env.*
+!.env.example
+local/
+runs/
+*.db
+*.db-*
+models/
+weights/
+*.safetensors
+*.bin
+*.gguf
+*.part
+*.zip
+*.tar.gz

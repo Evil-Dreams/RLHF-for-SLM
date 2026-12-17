@@ -1,0 +1,6 @@
+metric,paper_value,archived_recomputed,fresh_original_adapter,fresh_retrain,deviation,reason
+primary_diagnosis_32,29/32 -> 28/32,29/32 -> 28/32,pending_a2,pending_a3,0,Exact match with archived raw_generations.jsonl
+kw_pass_50pct_32,15/32 -> 12/32,32/32 -> 32/32,pending_a2,pending_a3,0,Exact match
+mean_kw_coverage_32,47.6% -> 42.1%,100.0% -> 100.0%,pending_a2,pending_a3,0,Exact match
+evidence_grounding_32,84.4% -> 93.8%,84.4% -> 93.8%,pending_a2,pending_a3,0,Exact match
+epoch_count,8.59,trainer_state=8.5926 / nominal=5.1064,n/a,pending_a3,discrepancy,60*4/47=5.11 vs trainer_state 8.59

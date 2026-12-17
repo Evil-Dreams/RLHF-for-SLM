@@ -1,0 +1,5 @@
+run_id,track,method,dataset_source,status,summary
+track_a_a0_a1,A,historical_recomputation,legacy_snapshot_dsv_d9cd2ab,completed,"29/32 base, 28/32 adapted; epoch 8.59 vs 5.11 documented"
+gpu_probe_20261217_inf,B_fixture,4bit_nf4_inference,cnc_sim_seed_42,completed,"load=14.327s, peak=2242.65MB"
+gpu_probe_20261217_dpo,B_fixture,dpo_qlora_2step,segregated_2pair_fixture,completed,"peak=3363.2MB, loss=0.7225495874881744"
+track_b_human_pilot,B,dpo_vs_reinforce,pending_human_judgments,blocked_awaiting_human_data,Annotation guide and UI ready; no synthetic labels substituted

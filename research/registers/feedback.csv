@@ -1,0 +1,1 @@
+judgment_id,episode_id,snapshot_hash,prompt_hash,blind_left_id,blind_right_id,choice,reason,evidence_ids,reviewer_pseudonym,expertise,consent_scope,origin,review_state,review_reason,utc
